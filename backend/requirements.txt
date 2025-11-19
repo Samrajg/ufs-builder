@@ -1,0 +1,17 @@
+# Core Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+
+# Environment Variable Management
+python-dotenv==1.0.0
+
+# Security & Rate Limiting
+Flask-Limiter==3.5.0
+
+# Testing
+pytest==7.4.2
+pytest-flask==1.2.0
+
+# For future ZIP file handling
+# This is part of the Python standard library, but listed for clarity.
+# zipfile
